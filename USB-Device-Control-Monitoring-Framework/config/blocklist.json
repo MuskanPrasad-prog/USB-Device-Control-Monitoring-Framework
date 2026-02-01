@@ -1,0 +1,8 @@
+{
+  "blocked_devices": [
+    {
+      "vendor_id": "1234",
+      "product_id": "9999"
+    }
+  ]
+}

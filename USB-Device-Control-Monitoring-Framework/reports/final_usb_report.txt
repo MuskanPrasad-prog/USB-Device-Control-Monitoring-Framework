@@ -1,0 +1,9 @@
+USB Device Control & Monitoring Report
+==================================================
+2026-02-01 08:55:52,485 - INFO - USB Monitoring Started
+2026-02-01 08:55:52,545 - INFO - Unauthorized USB detected: {'vendor_id': '0781', 'product_id': '5567', 'serial': 'USB\\VID_0781&PID_5567\\03001509042425185602'}
+2026-02-01 08:55:52,545 - INFO - USB storage blocked (simulated)
+2026-02-01 08:55:52,547 - INFO - Unauthorized USB detected: {'vendor_id': '32C2', 'product_id': '0018', 'serial': 'USB\\VID_32C2&PID_0018\\NO.161-0047-5'}
+2026-02-01 08:55:52,547 - INFO - USB storage blocked (simulated)
+2026-02-01 08:55:52,550 - INFO - Unauthorized USB detected: {'vendor_id': '0408', 'product_id': '5487', 'serial': 'USB\\VID_0408&PID_5487\\200901010001'}
+2026-02-01 08:55:52,551 - INFO - USB storage blocked (simulated)
